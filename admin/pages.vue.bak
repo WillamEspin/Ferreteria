@@ -1,0 +1,138 @@
+<template>
+  <div>
+    <v-card>
+      <v-card-title class="d-flex align-center">
+        <span class="text-h5">Páginas</span>
+        <v-spacer />
+        <v-text-field
+          v-model="search"
+          prepend-inner-icon="mdi-magnify"
+          label="Buscar..."
+          density="compact"
+          hide-details
+          clearable
+          class="mr-2"
+          style="max-width: 250px"
+        />
+        <v-btn color="primary" prepend-icon="mdi-plus" @click="createPage">
+          Nueva Página
+        </v-btn>
+      </v-card-title>
+
+      <v-card-text>
+        <v-table density="compact">
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Slug</th>
+              <th>Componentes</th>
+              <th>Estado</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="page in pages" :key="page.id">
+              <td class="font-weight-medium">{{ page.title }}</td>
+              <td><code>{{ page.slug }}</code></td>
+              <td>{{ page.components?.length || 0 }} bloques</td>
+              <td>
+                <v-chip
+                  :color="page.is_active ? 'success' : 'grey'"
+                  size="x-small"
+                  label
+                >
+                  {{ page.is_active ? 'Activa' : 'Inactiva' }}
+                </v-chip>
+                <v-chip
+                  v-if="page.is_home"
+                  color="info"
+                  size="x-small"
+                  label
+                  class="ml-1"
+                >
+                  Inicio
+                </v-chip>
+              </td>
+              <td>
+                <v-btn
+                  icon="mdi-pencil"
+                  size="small"
+                  variant="text"
+                  @click="openBuilder(page)"
+                />
+                <v-btn
+                  icon="mdi-content-copy"
+                  size="small"
+                  variant="text"
+                  @click="duplicatePage(page)"
+                />
+                <v-btn
+                  icon="mdi-delete"
+                  size="small"
+                  variant="text"
+                  color="error"
+                  @click="deletePage(page)"
+                />
+              </td>
+            </tr>
+          </tbody>
+        </v-table>
+      </v-card-text>
+    </v-card>
+  </div>
+</template>
+
+<script setup lang="ts">
+const api = useApi()
+const search = ref('')
+const allPages = ref<any[]>([])
+const pages = ref<any[]>([])
+
+async function loadPages() {
+  try {
+    const { data } = await api.get('/pages')
+    allPages.value = data.data || []
+    filterPages()
+  } catch {
+    allPages.value = []
+    pages.value = []
+  }
+}
+
+function filterPages() {
+  if (!search.value) { pages.value = allPages.value; return }
+  const term = search.value.toLowerCase()
+  pages.value = allPages.value.filter(p =>
+    p.title?.toLowerCase().includes(term) || p.slug?.toLowerCase().includes(term)
+  )
+}
+
+async function createPage() {
+  const { data } = await api.post('/pages', {
+    title: 'Nueva Página',
+    slug: `page-${Date.now()}`,
+    components: [],
+    is_active: true,
+  })
+  navigateTo(`/pages/builder/${data.data.id}`)
+}
+
+async function duplicatePage(page: any) {
+  await api.post(`/pages/${page.id}/duplicate`)
+  loadPages()
+}
+
+async function deletePage(page: any) {
+  if (confirm(`¿Eliminar "${page.title}"?`)) {
+    await api.delete(`/pages/${page.id}`)
+    loadPages()
+  }
+}
+
+function openBuilder(page: any) {
+  navigateTo(`/pages/builder/${page.id}`)
+}
+
+onMounted(loadPages)
+watch(search, filterPages)
+</script>

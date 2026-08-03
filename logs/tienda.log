@@ -1,0 +1,42 @@
+[WARN] The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.onlyBuiltDependencies". See https://pnpm.io/settings for the new home of each setting.
+$ nuxt dev --port 3001
+│
+●  Nuxt 4.5.0 (with Nitro 2.13.4, Vite 8.1.5 and Vue 3.5.40)
+[get-port] Unable to find an available port (tried 3001 on host "localhost"). Using alternative port 3000.
+
+  ➜ Local:    http://localhost:3000/
+  ➜ Network:  use --host to expose
+
+  ➜ DevTools: press Shift + Option + D in the browser (v3.3.1)
+
+ℹ Re-optimizing dependencies because vite config has changed
+✔ Vite client built in 35ms
+✔ Vite server built in 11ms
+[nitro] ✔ Nuxt Nitro server built in 657ms
+ℹ Vite server warmed up in 9ms
+ℹ Vite client warmed up in 10ms
+
+ WARN  [NUXT_B2005] Plugin /Users/willam/FERRETERIA/tienda/node_modules/.pnpm/nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+core@7.29.7_supports-color@10.2.2___@_551f161565ed3bd91ada93ddff7f3138/node_modules/nuxt/dist/pages/runtime/plugins/check-if-page-unused.js has no default export and will be ignored at build time.
+╰▶ fix: Add export default defineNuxtPlugin(() => {}) to your plugin.
+
+ℹ dependency optimized: axios
+[nuxt] ℹ Directory /Users/willam/FERRETERIA/tienda/stores/ created
+ℹ Restarting Nuxt...
+  ➜ DevTools: press Shift + Option + D in the browser (v3.3.1)
+
+✔ Vite client built in 15ms
+✔ Vite server built in 5ms
+[nitro] ✔ Nuxt Nitro server built in 567ms
+ℹ Vite server warmed up in 4ms
+ℹ Vite client warmed up in 4ms
+
+ WARN  [NUXT_B2005] Plugin /Users/willam/FERRETERIA/tienda/node_modules/.pnpm/nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+core@7.29.7_supports-color@10.2.2___@_551f161565ed3bd91ada93ddff7f3138/node_modules/nuxt/dist/pages/runtime/plugins/check-if-page-unused.js has no default export and will be ignored at build time.
+╰▶ fix: Add export default defineNuxtPlugin(() => {}) to your plugin.
+
+
+ WARN  Duplicated imports "useCart", the one from "/Users/willam/FERRETERIA/tienda/composables/useApi.ts" has been ignored and "/Users/willam/FERRETERIA/tienda/stores/cart.ts" is used
+
+
+ WARN  Duplicated imports "useCart", the one from "/Users/willam/FERRETERIA/tienda/composables/useApi.ts" has been ignored and "/Users/willam/FERRETERIA/tienda/stores/cart.ts" is used
+
+✔ Vite server hmr 1 files in 0.011ms

@@ -1,0 +1,15 @@
+$ nuxt dev --port 3000
+│
+●  Nuxt 4.2.0 (with Nitro 2.13.4, Vite 7.2.1 and Vue 3.5.23)
+[get-port] Unable to find an available port (tried 3000 on host "localhost"). Using alternative port 3002.
+
+  ➜ Local:    http://localhost:3002/
+  ➜ Network:  use --host to expose
+
+  ➜ DevTools: press Shift + Option + D in the browser (v2.7.0)
+
+✔ Vite client built in 29ms
+✔ Vite server built in 65ms
+[nitro] ✔ Nuxt Nitro server built in 1060ms
+ℹ Vite server warmed up in 1ms
+ℹ Vite client warmed up in 1ms

@@ -1,0 +1,110 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@unhead/vue": [
+        "../node_modules/.pnpm/@unhead+vue@3.2.3_esbuild@0.28.1_lightningcss@1.33.0_rolldown@1.2.0_rollup@4.62.2_srvx@_4b9e36a92b897cb391a9d613dd14cd5d/node_modules/@unhead/vue"
+      ],
+      "@nuxt/devtools": [
+        "../node_modules/.pnpm/@nuxt+devtools@3.3.1_db0@0.3.4_ioredis@5.11.1_supports-color@10.2.2__magic-string@1.1.0_e5e3de13656beaade525fed893beb0ab/node_modules/@nuxt/devtools"
+      ],
+      "@vue/runtime-core": [
+        "../node_modules/.pnpm/@vue+runtime-core@3.5.40/node_modules/@vue/runtime-core"
+      ],
+      "@vue/compiler-sfc": [
+        "../node_modules/.pnpm/@vue+compiler-sfc@3.5.40/node_modules/@vue/compiler-sfc"
+      ],
+      "@nuxt/schema": [
+        "../node_modules/.pnpm/@nuxt+schema@4.5.0/node_modules/@nuxt/schema"
+      ],
+      "nuxt": [
+        "../node_modules/.pnpm/nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+core@7.29.7_supports-color@10.2.2___@_551f161565ed3bd91ada93ddff7f3138/node_modules/nuxt"
+      ],
+      "nitropack/types": [
+        "../node_modules/.pnpm/nitropack@2.13.4_oxc-parser@0.140.0_rolldown@1.2.0_srvx@0.11.22_supports-color@10.2.2_v_949d490bbbb1c10c5dafcd1c9761c083/node_modules/nitropack/types"
+      ],
+      "nitropack/runtime": [
+        "../node_modules/.pnpm/nitropack@2.13.4_oxc-parser@0.140.0_rolldown@1.2.0_srvx@0.11.22_supports-color@10.2.2_v_949d490bbbb1c10c5dafcd1c9761c083/node_modules/nitropack/runtime"
+      ],
+      "nitropack": [
+        "../node_modules/.pnpm/nitropack@2.13.4_oxc-parser@0.140.0_rolldown@1.2.0_srvx@0.11.22_supports-color@10.2.2_v_949d490bbbb1c10c5dafcd1c9761c083/node_modules/nitropack"
+      ],
+      "defu": [
+        "../node_modules/.pnpm/defu@6.1.7/node_modules/defu"
+      ],
+      "h3": [
+        "../node_modules/.pnpm/h3@1.15.11/node_modules/h3"
+      ],
+      "consola": [
+        "../node_modules/.pnpm/consola@3.4.2/node_modules/consola"
+      ],
+      "ofetch": [
+        "../node_modules/.pnpm/ofetch@1.5.1/node_modules/ofetch"
+      ],
+      "crossws": [
+        "../node_modules/.pnpm/crossws@0.3.5/node_modules/crossws"
+      ],
+      "#app/types": [
+        "../node_modules/.pnpm/nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+core@7.29.7_supports-color@10.2.2___@_551f161565ed3bd91ada93ddff7f3138/node_modules/nuxt/dist/app/types"
+      ]
+    },
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "ESNext",
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "moduleDetection": "force",
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "allowArbitraryExtensions": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitOverride": true,
+    "module": "preserve",
+    "noEmit": true,
+    "types": [],
+    "moduleResolution": "Bundler",
+    "useDefineForClassFields": true,
+    "noImplicitThis": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": [
+    "./nuxt.node.d.ts",
+    "../modules/*.*",
+    "../nuxt.config.*",
+    "../.config/nuxt.*",
+    "../layers/*/nuxt.config.*",
+    "../layers/*/.config/nuxt.*",
+    "../layers/*/modules/*.*",
+    "../layers/*/modules/*/*.*",
+    "../nuxt.schema.*",
+    "../layers/*/nuxt.schema.*"
+  ],
+  "exclude": [
+    "../node_modules",
+    "../node_modules/.pnpm/nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+core@7.29.7_supports-color@10.2.2___@_551f161565ed3bd91ada93ddff7f3138/node_modules/nuxt/node_modules",
+    "../node_modules/.pnpm/@vueuse+nuxt@11.3.0_magicast@0.5.3_nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+co_51c6d64ed432a9c679c1bd5d8dee1f6d/node_modules/@vueuse/nuxt/node_modules",
+    "../node_modules/.pnpm/@pinia+nuxt@0.11.3_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.140.0_pinia@3.0.4_typ_603f0db702d63971913baf98e86da96a/node_modules/@pinia/nuxt/node_modules",
+    "../node_modules/.pnpm/@nuxt+devtools@3.3.1_db0@0.3.4_ioredis@5.11.1_supports-color@10.2.2__magic-string@1.1.0_e5e3de13656beaade525fed893beb0ab/node_modules/@nuxt/devtools/node_modules",
+    "../node_modules/.pnpm/@nuxt+telemetry@2.8.0_@nuxt+kit@4.5.0_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.14_e1dcc80fe9bec55c58f88d81ca5aef05/node_modules/@nuxt/telemetry/node_modules",
+    "../dist",
+    "../.data",
+    "../modules/*/runtime/**/*",
+    "../test/nuxt/**/*",
+    "../tests/nuxt/**/*",
+    "../layers/*/app/**/*",
+    "../layers/*/modules/*/runtime/**/*",
+    "../modules/*/runtime/server/**/*",
+    "../layers/*/server/**/*",
+    "../layers/*/modules/*/runtime/server/**/*",
+    "../node_modules/.pnpm/@vueuse+nuxt@11.3.0_magicast@0.5.3_nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+co_51c6d64ed432a9c679c1bd5d8dee1f6d/node_modules/runtime",
+    "../node_modules/.pnpm/@vueuse+nuxt@11.3.0_magicast@0.5.3_nuxt@4.5.0_@babel+plugin-syntax-jsx@7.29.7_@babel+co_51c6d64ed432a9c679c1bd5d8dee1f6d/node_modules/dist/runtime",
+    "../node_modules/.pnpm/@pinia+nuxt@0.11.3_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.140.0_pinia@3.0.4_typ_603f0db702d63971913baf98e86da96a/node_modules/runtime",
+    "../node_modules/.pnpm/@pinia+nuxt@0.11.3_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.140.0_pinia@3.0.4_typ_603f0db702d63971913baf98e86da96a/node_modules/dist/runtime",
+    "../node_modules/.pnpm/@nuxt+devtools@3.3.1_db0@0.3.4_ioredis@5.11.1_supports-color@10.2.2__magic-string@1.1.0_e5e3de13656beaade525fed893beb0ab/node_modules/runtime",
+    "../node_modules/.pnpm/@nuxt+devtools@3.3.1_db0@0.3.4_ioredis@5.11.1_supports-color@10.2.2__magic-string@1.1.0_e5e3de13656beaade525fed893beb0ab/node_modules/dist/runtime",
+    "../node_modules/.pnpm/@nuxt+telemetry@2.8.0_@nuxt+kit@4.5.0_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.14_e1dcc80fe9bec55c58f88d81ca5aef05/node_modules/runtime",
+    "../node_modules/.pnpm/@nuxt+telemetry@2.8.0_@nuxt+kit@4.5.0_magic-string@1.1.0_magicast@0.5.3_oxc-parser@0.14_e1dcc80fe9bec55c58f88d81ca5aef05/node_modules/dist/runtime"
+  ]
+}

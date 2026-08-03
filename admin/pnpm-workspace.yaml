@@ -1,0 +1,13 @@
+packages:
+  - '.'
+allowBuilds:
+  '@scarf/scarf': true
+  esbuild: true
+  unrs-resolver: true
+  vue-demi: true
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - '@scarf/scarf'
+  - esbuild
+  - unrs-resolver
+  - vue-demi

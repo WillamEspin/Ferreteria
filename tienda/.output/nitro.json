@@ -1,0 +1,15 @@
+{
+  "date": "2026-08-03T18:23:57.719Z",
+  "preset": "node-server",
+  "framework": {
+    "name": "nuxt",
+    "version": "4.5.0"
+  },
+  "versions": {
+    "nitro": "2.13.4"
+  },
+  "commands": {
+    "preview": "node server/index.mjs"
+  },
+  "config": {}
+}
